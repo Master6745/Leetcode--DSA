@@ -5,6 +5,7 @@ public:
        
         if(i==n){
             ans.push_back(temp);
+           
             return; 
         }
         temp.push_back(nums[i]);
